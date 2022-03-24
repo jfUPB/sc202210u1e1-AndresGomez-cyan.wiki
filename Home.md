@@ -1,36 +1,34 @@
 ## REPRESENTACION SIMBOLICA DEL PROGRAMA
-    int j;
-    int value;
-    int i;
-    int *SCREEN;
-    
+       int teclaf = 70;
+    int teclac = 67;
+
     while(1){
         if( kbhit() ){
-            int j = getch();
-
-            if( j == 70 ){
-                value = -1;
-                i = 16384;
-
+            int tecla = getch();
+            int *SCREEN;
+            int i = 16384;
+            int linea = -1;
+            
+            if( tecla == teclaf ){
                 while( i < 24576 ){
-                    SCREEN[i] = value;
+                    SCREEN[i] = linea;
                     i = i + 1;
                 }            
             }
 
-            if( j == 67 ){
-                value = 0;
-                i = 16384;
-
+            if( tecla == 67 ){
+                linea = 0;
                 while( i < 24576 ){
-                    SCREEN[i] = value;
+                    SCREEN[i] = linea;
                     i = i + 1;
                 }            
             }
         }
     }
 
-![image](https://user-images.githubusercontent.com/83442357/159837320-7ebc6c6c-1b9d-4ec2-a118-ea41a716989e.png)
-![image](https://user-images.githubusercontent.com/83442357/159837401-c92d2717-484b-46fb-81fa-2906bf869062.png)
-![image](https://user-images.githubusercontent.com/83442357/159837414-f0e95476-db7d-4c80-af68-b9cc43716a5e.png)
-![image](https://user-images.githubusercontent.com/83442357/159837419-a15c7958-6468-4402-8491-0b747b254b75.png)
+![image](https://user-images.githubusercontent.com/83442357/159855477-6ff92b21-6a6d-4e74-a106-ecbd2768113e.png)
+![image](https://user-images.githubusercontent.com/83442357/159855515-f01c22ae-cd24-49f1-aed8-40126b6437c3.png)
+![image](https://user-images.githubusercontent.com/83442357/159855558-96d7cdde-fb35-4c7e-a43a-f9efdc5b55c3.png)
+![image](https://user-images.githubusercontent.com/83442357/159855579-79776cf0-d857-43b4-a7ec-421487fd2873.png)
+
+
